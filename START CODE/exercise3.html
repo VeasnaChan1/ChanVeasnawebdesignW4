@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed Layout</title>
+  <style>
+    * {
+      margin: 1rem;
+      color: white;
+      box-sizing: border-box;
+    }
+
+    .box {
+      border-radius: 0.5rem;
+      border: 2px solid ;
+      padding: 1rem;
+    }
+
+    .header {
+      background-color: #1e90ff;
+      border-color: #0077ea;
+      height: 60px;
+    }
+
+    .footer {
+      background-color: #4169e1;
+      border-color: #1d44b8;
+      height: 60px;
+    }
+
+    .middle {
+      display: flex;       
+      flex-direction: row;         
+    }
+
+    .main {
+      flex-grow: 1;               
+      background-color: #3cb371;
+      border-color: #2f8d59;
+      display: flex;
+      flex-wrap: wrap;                      
+      align-content: flex-start;
+      width: 70%;
+    }
+
+    .sidebar {
+      background-color: #ff6347;
+      border-color: #e02200;
+      width: 30%;
+    }
+
+    .item {
+      background-color: #2f8d59;
+      border-color: #226741;
+      height: 50px;
+      width: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="header box">header</header>
+
+  <div class="middle">
+    <div class="main box">
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+      <div class="item box">item</div>
+    </div>
+
+    <div class="sidebar box">sidebar</div>
+  </div>
+
+  <footer class="footer box">footer</footer>
+</body>
+</html>
